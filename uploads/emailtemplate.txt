@@ -1,0 +1,8 @@
+Subject: Hello {{Name}}, your certificate is ready!
+
+Hi {{Name}},
+
+Thank you for attending the event from {{Organization}}. Attached is your certificate.
+
+Regards,
+Team Organizers
